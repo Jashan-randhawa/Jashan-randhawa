@@ -33,7 +33,7 @@
 </p>
 
 - 🤖 **AI & ML:** Google Gemini AI · OpenAI API · Azure Face API & Cognitive Services · InsightFace · Computer Vision (OpenCV, pHash, dHash) · Groq LLMs · Scikit-Learn
-- 💻 **Frontend & Mobile:** Next.js · React (React 19) · React Native (Expo) · TypeScript · Vite · Tailwind CSS · Redux Toolkit · TanStack Query
+- 💻 **Frontend & Mobile:** Next.js · React 19 · React Native (Expo) · TypeScript · Vite · Tailwind CSS · Redux Toolkit · TanStack Query
 - ⚙️ **Backend & Databases:** Node.js · Express.js (v5) · FastAPI · Python · MongoDB Atlas · PostgreSQL · MySQL · Prisma ORM · Docker · Socket.io
 - 🔐 **Auth & Security:** Clerk · JWT · Passport.js · OAuth 2.0 · Zod Validation · Rate Limiting & Input Sanitization
 
@@ -74,7 +74,7 @@
 <br/>
 [🌐 Live Demo](https://chat-application-five-kappa.vercel.app/) • [💻 Source Code](https://github.com/Jashan-randhawa/Chat-Application)
 - In-stream TF-IDF + Logistic Regression spam classifier achieving **94% accuracy**, auto-filtering malicious messages in real time.
-- Bi-directional messaging with Socket.io, JWT-based session security, typing indicators, and a responsive React frontend on Vercel.
+- Bidirectional messaging with Socket.io, JWT-based session security, typing indicators, and a responsive React frontend on Vercel.
 
 #### 📚 [LibraryOS — Library Management SaaS](https://library-managment-system-ochre.vercel.app/)
 `React` `TypeScript` `Node.js` `Express` `MongoDB`
